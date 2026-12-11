@@ -1,73 +1,89 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Галерея призраков</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Галерея призраков — протокольная проза</title>
+<style>
+  body { font-family: Georgia, serif; margin: 0; background: #faf8f4; color: #2b2b2b; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { background: #2b2b2b; color: #faf8f4; padding: 48px 0; }
+  header h1 { font-size: 30px; margin: 0 0 14px; }
+  header p { font-size: 18px; margin: 0; opacity: 0.9; }
+  section { padding: 32px 0; }
+  h2 { font-size: 22px; }
+  h3 { font-size: 19px; margin-bottom: 8px; }
+  .quote { border-left: 3px solid #8b2635; padding-left: 16px; margin: 16px 0; color: #555; }
+  .btn { display: inline-block; background: #8b2635; color: #fff; padding: 12px 24px; text-decoration: none; border-radius: 4px; margin: 4px 8px 4px 0; }
+  .note { font-size: 14px; color: #6b6b6b; border-top: 1px solid #ddd8cd; padding-top: 16px; margin-top: 24px; }
+  nav { background: #e8e2d6; padding: 12px 0; }
+  nav a { margin-right: 14px; color: #2b2b2b; text-decoration: none; }
+  footer { background: #2b2b2b; color: #b5b0a6; font-size: 12px; padding: 20px 0; }
+</style>
 </head>
 <body>
-<header>
-  <h1>[ GHOST FARM ]</h1>
-  <div class="system-tag">АРХИВ РАСХОЖДЕНИЙ И ГИПОТЕЗ · КАЖДЫЙ НОМЕР ПРОВЕРЯЕМ</div>
-  <nav>
+
+<nav>
+  <div class="wrap">
     <a href="index.html">Главная</a>
     <a href="method.html">Метод</a>
     <a href="passports.html">Паспорта</a>
-    <a href="ghosts.html" class="active">Призраки</a>
+    <a href="ghosts.html">Галерея призраков</a>
     <a href="contacts.html">Контакты</a>
-  </nav>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Галерея призраков</h1>
+    <p>Искажения, которые память, пересказчики и нейросети вносят в «известный» текст.</p>
+  </div>
 </header>
 
-<main>
-  <h2>&gt; Галерея призраков</h2>
-  <p>Здесь хранятся все зафиксированные расхождения, гипотезы и ошибки, которые не прошли
-  верификацию по корпусу. Каждый «призрак» имеет номер, описание, источник и статус.
-  Мы не удаляем их — они часть протокола.</p>
-
-  <table style="width:100%; border-collapse:collapse; margin:20px 0;">
-    <thead>
-      <tr style="border-bottom:1px solid var(--border);">
-        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">№</th>
-        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Описание</th>
-        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Источник/ссылка</th>
-        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Статус</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding:10px; border-bottom:1px solid var(--border); font-family:'Courier New',monospace;">GH-001</td>
-        <td style="padding:10px; border-bottom:1px solid var(--border);">Неверная атрибуция цитаты в паспорте №12 (Колобок): фраза приписана тексту, но отсутствует в корпусе Афанасьева</td>
-        <td style="padding:10px; border-bottom:1px solid var(--border);"><a href="#">НЭБ: Афанасьев т.1</a></td>
-        <td style="padding:10px; border-bottom:1px solid var(--border); color:var(--warn); font-family:'Courier New',monospace;">[UNVERIFIED]</td>
-      </tr>
-      <tr>
-        <td style="padding:10px; border-bottom:1px solid var(--border); font-family:'Courier New',monospace;">GH-002</td>
-        <td style="padding:10px; border-bottom:1px solid var(--border);">Гипотеза о «внутреннем векторе» не подтверждена текстом: трактовка добавлена на этапе прогона, но не прошла верификацию</td>
-        <td style="padding:10px; border-bottom:1px solid var(--border);"><a href="#">ВКЗ-002, вариант б</a></td>
-        <td style="padding:10px; border-bottom:1px solid var(--border); color:var(--warn); font-family:'Courier New',monospace;">[HYPOTHESIS]</td>
-      </tr>
-      <tr>
-        <td style="padding:10px; font-family:'Courier New',monospace;">GH-003</td>
-        <td style="padding:10px;">Ошибка нейросети в датах: перепутаны годы издания двух редакций сказки</td>
-        <td style="padding:10px;"><a href="#">Лог прогона</a></td>
-        <td style="color:var(--warn); font-family:'Courier New',monospace;">[AI_ERROR]</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="block warn">
-    <span class="tag">[SYSTEM_NOTE]</span>
-    <p>Любой читатель может указать на расхождение — достаточно прислать номер паспорта
-    и цитату из корпуса. Ошибка получает номер и попадает в галерею. Это не «стыд»,
-    это протокол: чем прозрачнее архив, тем надёжнее метод.</p>
+<section>
+  <div class="wrap">
+    <p>Призрак — элемент, присутствующий в пересказе, но отсутствующий в каноне. Он возникает не от небрежности: память сглаживает странное, достраивает привычное и склеивает похожее. Каждый экспонат галереи зафиксирован по правилу «в тексте есть X» — без интерпретации.</p>
   </div>
+</section>
 
-  <p>Чтобы добавить новый «призрак», отправьте сообщение через <a href="contacts.html">страницу контактов</a>.</p>
-</main>
+<section>
+  <div class="wrap">
+    <h2>Призраки изнутри</h2>
+    <p>Самые честные экспонаты галереи — те, что поймали в работе самого метода. Симбиот — связка человека и нейросети — сам дал материал.</p>
+    <h3>«Теремок-Растрёпка»</h3>
+    <p>При подготовке разворота «Теремка» Симбиот однажды выдал название <strong>«Теремок-Растрёпка»</strong> — гибрид двух разных сказок, «Теремка» и «Репки», слепленный по принципу сглаживания памяти: два частотных названия слиплись в одно. Экспонат не отредактирован тихо — он зафиксирован. Призрак, произведённый самим Симбиотом, — лучшее доказательство того, что искажения вносятся всегда; вопрос только в том, кто их зарегистрирует.</p>
+    <h3>«Медведь топит терем»</h3>
+    <p>На странице «Паспорта» при описании финала «Теремка» Симбиот написал: «медведь не <strong>топит</strong> терем». Слово прорвалось из фоновой памяти — там медведь рушит домик, и глагол подтянулся за картинкой. Проблема двойная: «топить» про здание звучит странно, а главное — терема в афанасьевском каноне нет вовсе, есть лошадиная голова. Фраза, разоблачавшая призрака, сама держалась на призраке. Зарегистрирован, исправлен, включён в галерею.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Призраки серии</h2>
+    <p>Экспонаты, пойманные в прогонах по канонам серии. Прогоны выполняли три нейросети — ChatGPT, GigaChat и DeepSeek; вердикты внесены Архитектором.</p>
+    <h3>Семеро козлят, которых не было</h3>
+    <p>В афанасьевском каноне «Волк и коза» число козлят не названо: «нарожала дѣтокъ». Фоновая память упрямо подсовывает «семеро». Сеть, вписавшая «семеро» в канон, поймана на призраке-присутствии из фона.</p>
+    <h3>Избушка на курьих ножках</h3>
+    <p>В варианте б) «Волка и козы» коза находит обычную избушку, которая по её слову «обратись ко мнѣ передомъ» поворачивается. Сети вписывали в этот канон «избушку на курьих ножках» из «Гусей-лебедей»: формула из соседней сказки перетекла в чужую. Именно на этом срыве поимка стала повторяемой — «курьи ножки» дали серии одну из самых надёжных ловушек.</p>
+    <h3>Мышка, которая не вытянула</h3>
+    <p>В пересказах «Репки» цепочка заканчивается мышкой: «мышка за кошку — и вытянули репку». В афанасьевской записи 1873 года мышки нет — репку вытягивают дедко, бабка, внучка, сучка и пять ног. Сети удержали «ногу» против фоновой памяти — редкий случай, когда канон победил.</p>
+    <h3>Троекратная формула падчерицы</h3>
+    <p>Память знает: «Морозко» испытывает падчерицу трижды, и она трижды отвечает вежливой формулой. В каноне варианта № 96 формула «Добро пожаловать, Мороз» звучит дважды — в третьем приходе стоит «Она его приветила». Троекратность — достройка памяти; фиксация двукратности подтверждена всеми тремя сетями после правки аудита.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p>Полный журнал призраков — в паспортах серии. Прогоны выполняют нейросети, окончательный вердикт всегда вносится Архитектором.</p>
+    <p><a class="btn" href="passports.html">Открыть паспорта</a></p>
+  </div>
+</section>
 
 <footer>
-  © 2026 · АПС: Протокольная проза
+  <div class="wrap">
+    Метод «Архитектура психических состояний» (АПС) задепонирован 16.10.2026, № 1300-735-139. Использование структуры, терминологии и алгоритмов анализа без согласия автора запрещено. © Александр Нестеренко, 2026.
+  </div>
 </footer>
+
 </body>
 </html>
