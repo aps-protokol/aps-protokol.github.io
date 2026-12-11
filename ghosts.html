@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея призраков</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>[ GHOST FARM ]</h1>
+  <div class="system-tag">АРХИВ РАСХОЖДЕНИЙ И ГИПОТЕЗ · КАЖДЫЙ НОМЕР ПРОВЕРЯЕМ</div>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="method.html">Метод</a>
+    <a href="passports.html">Паспорта</a>
+    <a href="ghosts.html" class="active">Призраки</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+</header>
+
+<main>
+  <h2>&gt; Галерея призраков</h2>
+  <p>Здесь хранятся все зафиксированные расхождения, гипотезы и ошибки, которые не прошли
+  верификацию по корпусу. Каждый «призрак» имеет номер, описание, источник и статус.
+  Мы не удаляем их — они часть протокола.</p>
+
+  <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+    <thead>
+      <tr style="border-bottom:1px solid var(--border);">
+        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">№</th>
+        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Описание</th>
+        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Источник/ссылка</th>
+        <th style="text-align:left; padding:8px; color:var(--dim); font-family:'Courier New',monospace;">Статус</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:10px; border-bottom:1px solid var(--border); font-family:'Courier New',monospace;">GH-001</td>
+        <td style="padding:10px; border-bottom:1px solid var(--border);">Неверная атрибуция цитаты в паспорте №12 (Колобок): фраза приписана тексту, но отсутствует в корпусе Афанасьева</td>
+        <td style="padding:10px; border-bottom:1px solid var(--border);"><a href="#">НЭБ: Афанасьев т.1</a></td>
+        <td style="padding:10px; border-bottom:1px solid var(--border); color:var(--warn); font-family:'Courier New',monospace;">[UNVERIFIED]</td>
+      </tr>
+      <tr>
+        <td style="padding:10px; border-bottom:1px solid var(--border); font-family:'Courier New',monospace;">GH-002</td>
+        <td style="padding:10px; border-bottom:1px solid var(--border);">Гипотеза о «внутреннем векторе» не подтверждена текстом: трактовка добавлена на этапе прогона, но не прошла верификацию</td>
+        <td style="padding:10px; border-bottom:1px solid var(--border);"><a href="#">ВКЗ-002, вариант б</a></td>
+        <td style="padding:10px; border-bottom:1px solid var(--border); color:var(--warn); font-family:'Courier New',monospace;">[HYPOTHESIS]</td>
+      </tr>
+      <tr>
+        <td style="padding:10px; font-family:'Courier New',monospace;">GH-003</td>
+        <td style="padding:10px;">Ошибка нейросети в датах: перепутаны годы издания двух редакций сказки</td>
+        <td style="padding:10px;"><a href="#">Лог прогона</a></td>
+        <td style="color:var(--warn); font-family:'Courier New',monospace;">[AI_ERROR]</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="block warn">
+    <span class="tag">[SYSTEM_NOTE]</span>
+    <p>Любой читатель может указать на расхождение — достаточно прислать номер паспорта
+    и цитату из корпуса. Ошибка получает номер и попадает в галерею. Это не «стыд»,
+    это протокол: чем прозрачнее архив, тем надёжнее метод.</p>
+  </div>
+
+  <p>Чтобы добавить новый «призрак», отправьте сообщение через <a href="contacts.html">страницу контактов</a>.</p>
+</main>
+
+<footer>
+  © 2026 · АПС: Протокольная проза
+</footer>
+</body>
+</html>
