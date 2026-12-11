@@ -1,54 +1,76 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — протокольная проза</title>
+<style>
+  body { font-family: Georgia, serif; margin: 0; background: #faf8f4; color: #2b2b2b; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { background: #2b2b2b; color: #faf8f4; padding: 48px 0; }
+  header h1 { font-size: 30px; margin: 0 0 14px; }
+  header p { font-size: 18px; margin: 0; opacity: 0.9; }
+  section { padding: 32px 0; }
+  h2 { font-size: 22px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 10px; }
+  .contact { background: #e8e2d6; padding: 16px 20px; border-radius: 4px; margin: 16px 0; }
+  .note { font-size: 14px; color: #6b6b6b; border-top: 1px solid #ddd8cd; padding-top: 16px; margin-top: 24px; }
+  nav { background: #e8e2d6; padding: 12px 0; }
+  nav a { margin-right: 14px; color: #2b2b2b; text-decoration: none; }
+  footer { background: #2b2b2b; color: #b5b0a6; font-size: 12px; padding: 20px 0; }
+</style>
 </head>
 <body>
-<header>
-  <h1>[ СВЯЗЬ ]</h1>
-  <div class="system-tag">КАНАЛ ОБРАТНОЙ СВЯЗИ · ОТКРЫТ</div>
-  <nav>
+
+<nav>
+  <div class="wrap">
     <a href="index.html">Главная</a>
     <a href="method.html">Метод</a>
     <a href="passports.html">Паспорта</a>
-    <a href="ghosts.html">Призраки</a>
-    <a href="contacts.html" class="active">Контакты</a>
-  </nav>
+    <a href="ghosts.html">Галерея призраков</a>
+    <a href="contacts.html">Контакты</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Контакты</h1>
+    <p>Запрос полного паспорта, сотрудничество, права на метод.</p>
+  </div>
 </header>
 
-<main>
-  <h2>&gt; Отправить сигнал</h2>
-  <p>Нашли «призрака» в паспорте? Хотите предложить героя для протокола?
-  Напишите — сообщение уйдёт напрямую на почту автора.</p>
-
-  <form action="mailto:vasya@mail.ru" method="post" enctype="text/plain">
-    <label for="name">Ваше имя:</label>
-    <input type="text" id="name" name="name" placeholder="Архитектор / читатель / аудит">
-
-    <label for="email">Ваш e-mail:</label>
-    <input type="email" id="email" name="email" placeholder="адрес для ответа">
-
-    <label for="msg">Сообщение:</label>
-    <textarea id="msg" name="message" rows="6"
-      placeholder="Номер паспорта и описание расхождения…"></textarea>
-
-    <button type="submit">[ ОТПРАВИТЬ ]</button>
-  </form>
-
-  <div class="block">
-    <h3>&gt; Альтернативные каналы</h3>
-    <p>Публикации паспортов: <a href="https://proza.ru">Проза.ру</a> — замените
-    ссылку на страницу ваших текстов.</p>
-    <p>Сообщество: <a href="https://vk.ru">ВКонтакте</a> — ссылка на вашу группу
-    или мастерскую.</p>
+<section>
+  <div class="wrap">
+    <h2>Что можно запросить</h2>
+    <ul>
+      <li><strong>Полный паспорт серии</strong> — с протоколом, сводами прогонов и журналом серии. Предоставляется по запросу: полная форма протокола не публикуется, она входит в метод.</li>
+      <li><strong>Паспортизация нового текста</strong> — прохождение метода «Архитектура психических состояний» по произведению, которое вы укажете.</li>
+      <li><strong>Использование метода</strong> — метод задепонирован 16.10.2026 (№ 1300-735-139); структура, терминология и алгоритмы анализа используются по согласованию с автором.</li>
+    </ul>
   </div>
-</main>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Как связаться</h2>
+    <div class="contact">
+      <p><strong>Автор метода (Архитектор):</strong> Александр Нестеренко</p>
+      <p><strong>Почта:</strong>drivern@mail.ru</p>
+      <p><strong>Другой канал:</strong> Telegram @zov2030
+      tel.+7 </p>
+    </div>
+        <p>В запросе укажите: какой паспорт хотите получить или какой текст предложить для паспортизации. Отвечаем лично, вердикт Архитектора не делегируется.</p>
+
+    <p class="note">Сайт — витрина метода «Протокольная проза». Прогоны по канонам выполняют нейросети (ChatGPT, GigaChat, DeepSeek), аудит — нейросеть AI; окончательный вердикт всегда вносится Архитектором.</p>
+  </div>
+</section>
 
 <footer>
-  © 2026 · АПС: Протокольная проза
+  <div class="wrap">
+    Метод «Архитектура психических состояний» (АПС) задепонирован 16.10.2026, № 1300-735-139. Использование структуры, терминологии и алгоритмов анализа без согласия автора запрещено. © Александр Нестеренко, 2026.
+  </div>
 </footer>
+
 </body>
 </html>
