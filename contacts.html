@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>[ СВЯЗЬ ]</h1>
+  <div class="system-tag">КАНАЛ ОБРАТНОЙ СВЯЗИ · ОТКРЫТ</div>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="method.html">Метод</a>
+    <a href="passports.html">Паспорта</a>
+    <a href="ghosts.html">Призраки</a>
+    <a href="contacts.html" class="active">Контакты</a>
+  </nav>
+</header>
+
+<main>
+  <h2>&gt; Отправить сигнал</h2>
+  <p>Нашли «призрака» в паспорте? Хотите предложить героя для протокола?
+  Напишите — сообщение уйдёт напрямую на почту автора.</p>
+
+  <form action="mailto:vasya@mail.ru" method="post" enctype="text/plain">
+    <label for="name">Ваше имя:</label>
+    <input type="text" id="name" name="name" placeholder="Архитектор / читатель / аудит">
+
+    <label for="email">Ваш e-mail:</label>
+    <input type="email" id="email" name="email" placeholder="адрес для ответа">
+
+    <label for="msg">Сообщение:</label>
+    <textarea id="msg" name="message" rows="6"
+      placeholder="Номер паспорта и описание расхождения…"></textarea>
+
+    <button type="submit">[ ОТПРАВИТЬ ]</button>
+  </form>
+
+  <div class="block">
+    <h3>&gt; Альтернативные каналы</h3>
+    <p>Публикации паспортов: <a href="https://proza.ru">Проза.ру</a> — замените
+    ссылку на страницу ваших текстов.</p>
+    <p>Сообщество: <a href="https://vk.ru">ВКонтакте</a> — ссылка на вашу группу
+    или мастерскую.</p>
+  </div>
+</main>
+
+<footer>
+  © 2026 · АПС: Протокольная проза
+</footer>
+</body>
+</html>
