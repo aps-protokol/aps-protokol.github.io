@@ -1,0 +1,106 @@
+:root {
+  --bg: #0d1117;
+  --panel: #161b22;
+  --text: #c9d1d9;
+  --dim: #8b949e;
+  --accent: #58a6ff;
+  --warn: #f0883e;
+  --ok: #3fb950;
+  --border: #30363d;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+.mono { font-family: "Courier New", monospace; }
+header {
+  background: #010409;
+  border-bottom: 1px solid var(--border);
+  padding: 24px 16px 18px;
+  text-align: center;
+}
+h1 {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  letter-spacing: 3px;
+  color: #fff;
+}
+.system-tag {
+  color: var(--dim);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  margin-top: 6px;
+}
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+nav a:hover, nav a.active { background: var(--panel); border-color: var(--accent); }
+main { max-width: 760px; margin: auto; padding: 28px 16px; }
+h2 { font-family: "Courier New", monospace; color: var(--accent); font-size: 22px; }
+h3 { font-family: "Courier New", monospace; color: var(--text); }
+a { color: var(--accent); }
+.block {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 18px 0;
+}
+.block.warn { border-left-color: var(--warn); }
+.tag {
+  color: var(--warn);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+}
+.passport {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 14px 0;
+}
+.passport .status { color: var(--ok); font-family: "Courier New", monospace; font-size: 13px; }
+.passport a { color: var(--accent); text-decoration: none; font-weight: bold; }
+footer {
+  border-top: 1px solid var(--border);
+  color: var(--dim);
+  text-align: center;
+  padding: 18px 16px;
+  font-size: 13px;
+  font-family: "Courier New", monospace;
+}
+input, textarea {
+  width: 100%;
+  background: #0d1117;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  margin: 4px 0 14px;
+}
+button {
+  background: var(--accent);
+  color: #0d1117;
+  border: 0;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  cursor: pointer;
+}
+table { color: var(--text); }
+table a { color: var(--accent); }
